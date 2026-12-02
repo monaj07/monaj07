@@ -15,4 +15,4 @@ PhD in computer vision (ANU) and a postdoc at Oxford, then applied AI in industr
 
 Python · PyTorch · Hugging Face · Ollama · LLM evaluation · agents · computer vision
 
-📍 Melbourne, Australia · open to AI engineering and LLM evaluation roles
+📍 Melbourne, Australia
